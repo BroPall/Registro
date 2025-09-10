@@ -82,7 +82,7 @@ public class RegisterActivity2 extends AppCompatActivity {
 
 //              Toast.makeText(RegisterActivity2.this, hasil, Toast.LENGTH_LONG).show();
                 new AlertDialog.Builder(RegisterActivity2.this)
-                        .setTitle("Data Registrasi")
+                        .setTitle("Data Registrasi ")
                         .setMessage(hasil)
                         .setPositiveButton("Tutup", null)
                         .show();
