@@ -4,7 +4,6 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
-import android.widget.ImageView;
 import android.widget.Spinner;
 import android.text.method.PasswordTransformationMethod;
 
@@ -77,9 +76,9 @@ public class RegisterActivity2 extends AppCompatActivity {
                         + "NIM      : " + nim + "\n"
                         + "Password : " + pw + "\n"
                         + "Telepon  : " + phone + "\n"
-                        + "Alamat   : " + alamat + "\n"
                         + "Agama    : " + agama + "\n"
-                        + "Gender   : " + gender;
+                        + "Gender   : " + gender + "\n"
+                        + "Alamat   : " + alamat;
 
 //              Toast.makeText(RegisterActivity2.this, hasil, Toast.LENGTH_LONG).show();
                 new AlertDialog.Builder(RegisterActivity2.this)
